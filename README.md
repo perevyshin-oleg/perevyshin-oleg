@@ -1,5 +1,5 @@
 ## Hi there 👋
-
+I specialize in developing games and applications in Unity, covering the full development cycle—from the client side to the backend on ASP.NET Core. I actively study modern architectural approaches (ECS, DDD, CQRS). In my free time, I explore backend development with ASP.NET Core and work on my own puzzle-strategy project using ECS (Entitas), as well as develop a cloud server for the game on ASP.NET Core.
 
 ## 🌐 Socials:
 [![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/perik.udmurt) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/perevyshin-oleg) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:perevyshin.oleg@gmail.com) 
